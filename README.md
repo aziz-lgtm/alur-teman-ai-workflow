@@ -2,7 +2,7 @@
 
 ## 1. Executive Summary & Architectural Philosophy
 
-This document specifies the complete end-to-end system architecture for a production-grade, multi-tenant **Visual AI Workflow & Agent Studio** engineered to demonstrate senior-level frontend systems engineering, deterministic graph state management, real-time streaming telemetry, and resilient AI agent orchestration.
+This document specifies the complete end-to-end system architecture for a production-grade, multi-tenant **Visual AI Workflow & Agent Studio** engineered to demonstrate deterministic graph state management, real-time streaming telemetry, and resilient AI agent orchestration.
 
 ### Core Design Principles
 
